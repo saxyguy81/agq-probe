@@ -9,7 +9,7 @@
         "probe",
         "run_probe.py"
       ],
-      "timeout_s": 300,
+      "timeout_s": 120,
       "tests_min": 1,
       "tests_max": 50,
       "on": [
