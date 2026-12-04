@@ -1,0 +1,37 @@
+{
+  "v": 1,
+  "checks": [
+    {
+      "context": "compile",
+      "kind": "pycompile",
+      "python": "3.9",
+      "paths": [
+        "probe",
+        "run_probe.py"
+      ],
+      "timeout_s": 120,
+      "tests_min": 1,
+      "tests_max": 50,
+      "on": [
+        "pull_request",
+        "push"
+      ]
+    }
+  ],
+  "lanes": {
+    "unit": {
+      "image": "py311",
+      "deps": {
+        "tools": [
+          "git"
+        ]
+      },
+      "cores": 1,
+      "mem_gb": 1,
+      "wall_s": 120,
+      "count": "junit",
+      "git_tree": true,
+      "default": true
+    }
+  }
+}
